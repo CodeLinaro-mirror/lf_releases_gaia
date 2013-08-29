@@ -1,0 +1,6 @@
+apps/*
+test_apps/*
+showcase_apps/*
+external-apps/*
+test_external_apps/*
+../vendor/qcom/proprietary/b2g_tests/apps/*
