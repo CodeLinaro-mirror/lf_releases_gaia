@@ -2,4 +2,5 @@
 
 travis-artifacts upload --path artifacts/
 echo "Uploaded to:"
-echo "http://mozilla-releng-travis-uploads.s3.amazonaws.com/artifacts/$TRAVIS_BUILD_ID/$TRAVIS_JOB_ID"
+echo
+"http://mozilla-releng-travis-uploads.s3.amazonaws.com/artifacts/$TRAVIS_BUILD_NUMBER/$TRAVIS_JOB_NUMBER/iupload.txt"
